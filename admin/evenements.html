@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Espace Admin | Huyel Voyages</title>
+    <meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" name="viewport">
+
+    <!-- Bootstrap 3.3.7 -->
+    <link rel="stylesheet" href="../public/assets/bower_components/bootstrap/dist/css/bootstrap.min.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="../public/assets/bower_components/font-awesome/css/font-awesome.min.css">
+    <!-- Ionicons -->
+    <link rel="stylesheet" href="../public/assets/bower_components/Ionicons/css/ionicons.min.css">
+    <!-- Theme style -->
+    <link rel="stylesheet" href="../public/assets/dist/css/AdminLTE.min.css">
+    <!-- AdminLTE Skins -->
+    <link rel="stylesheet" href="../public/assets/dist/css/skins/skin-blue.min.css">
+
+    <!-- Google Font -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600,700">
+</head>
+
+<body class="hold-transition skin-blue sidebar-mini">
+    <div class="wrapper">
+
+        <!-- Main Header -->
+        <header class="main-header">
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                <span class="logo-mini"><b>H</b>Y</span>
+                <span class="logo-lg"><b>Huyel</b> Voyages</span>
+            </a>
+
+            <!-- Navbar -->
+            <nav class="navbar navbar-static-top" role="navigation">
+                <!-- Sidebar toggle button-->
+                <a href="#" class="sidebar-toggle" data-toggle="push-menu" role="button">
+                    <span class="sr-only">Toggle navigation</span>
+                </a>
+                <div class="navbar-custom-menu">
+                    <ul class="nav navbar-nav">
+                        <!-- User Account -->
+                        <li class="dropdown user user-menu">
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                                <img src="../public/assets/img/user2-160x160.jpg" class="user-image" alt="User Image">
+                                <span class="hidden-xs">Administrateur</span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li class="user-header">
+                                    <img src="../public/assets/img/user2-160x160.jpg" class="img-circle"
+                                        alt="User Image">
+                                    <p>Administrateur - Huyel Voyages</p>
+                                </li>
+                                <li class="user-footer">
+                                    <div class="pull-left">
+                                        <a href="#" class="btn btn-default btn-flat">Profil</a>
+                                    </div>
+                                    <div class="pull-right">
+                                        <a href="#" class="btn btn-default btn-flat">Déconnexion</a>
+                                    </div>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </header>
+
+        <!-- Sidebar -->
+        <aside class="main-sidebar">
+            <section class="sidebar">
+                <!-- Sidebar user panel -->
+                <div class="user-panel">
+                    <div class="pull-left image">
+                        <img src="../public/assets/img/user2-160x160.jpg" class="img-circle" alt="User Image">
+                    </div>
+                    <div class="pull-left info">
+                        <p>Administrateur</p>
+                        <a href="#"><i class="fa fa-circle text-success"></i> En ligne</a>
+                    </div>
+                </div>
+
+                <!-- Navigation -->
+                <ul class="sidebar-menu" data-widget="tree">
+                    <li class="header">NAVIGATION</li>
+                    <li><a href="home.html"><i class="fa fa-newspaper-o text-primary"></i> <span>Accueil</span></a>
+                    </li>
+                    <li><a href="actualites.html"><i class="fa fa-newspaper-o text-primary"></i> <span>Actualités</span></a>
+                    </li>
+                    <li><a href="evenements.html"><i class="fa fa-calendar text-success"></i> <span>Événements</span></a>
+                    </li>
+                    <li><a href="destinations.html"><i class="fa fa-map-marker text-danger"></i>
+                            <span>Destinations</span></a></li>
+                    <li><a href="message.html"><i class="fa fa-envelope text-warning"></i> <span>Messages</span></a></li>
+                </ul>
+            </section>
+        </aside>
+
+        <div class="content-wrapper">
+            <section class="content">
+
+                <!-- Header -->
+                <div class="clearfix">
+                    <h1 class="pull-left text-primary">Gestion des Événements</h1>
+                    <!-- Bouton Ajouter -->
+                    <button class="btn btn-success pull-right" data-toggle="modal" data-target="#addEventModal">
+                        <i class="fa fa-plus"></i> Ajouter un événement
+                    </button>
+                </div>
+                <hr>
+
+                <!-- Carrousel Bootstrap 3 -->
+                <div id="eventCarousel" class="carousel slide" data-ride="carousel">
+
+                    <!-- Slides -->
+                    <div class="carousel-inner">
+
+                        <!-- Événement 1 -->
+                        <div class="item active text-center">
+                            <div class="thumbnail" style="max-width:500px; margin:0 auto;">
+                                <img src="../public/assets/img/huyel.png" alt="Concert Live"
+                                    style="max-height:250px; object-fit:cover;">
+                                <div class="caption">
+                                    <h4><strong>Concert Live</strong></h4>
+                                    <p><i class="fa fa-map-marker text-danger"></i> Libreville</p>
+                                    <p><i class="fa fa-whatsapp text-success"></i> +241 06 12 34 56</p>
+                                    <p><i class="fa fa-clock-o"></i> 12 Décembre 2025 (3 jours)</p>
+                                    <p><i class="fa fa-users"></i> 150 places</p>
+                                    <p class="text-primary"><strong>25 000 FCFA</strong></p>
+                                    <button class="btn btn-danger btn-block">
+                                        <i class="fa fa-trash"></i> Supprimer
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Événement 2 -->
+                        <div class="item text-center">
+                            <div class="thumbnail" style="max-width:500px; margin:0 auto;">
+                                <img src="../public/assets/img/huyel.png" alt="Randonnée"
+                                    style="max-height:250px; object-fit:cover;">
+                                <div class="caption">
+                                    <h4><strong>Randonnée Monts de Cristal</strong></h4>
+                                    <p><i class="fa fa-map-marker text-danger"></i> Monts de Cristal</p>
+                                    <p><i class="fa fa-whatsapp text-success"></i> +241 07 89 65 43</p>
+                                    <p><i class="fa fa-clock-o"></i> 20 Janvier 2026 (2 jours)</p>
+                                    <p><i class="fa fa-users"></i> 40 places</p>
+                                    <p class="text-primary"><strong>50 000 FCFA</strong></p>
+                                    <button class="btn btn-danger btn-block">
+                                        <i class="fa fa-trash"></i> Supprimer
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Contrôles -->
+                    <a class="left carousel-control" href="#eventCarousel" data-slide="prev">
+                        <span class="glyphicon glyphicon-chevron-left"></span>
+                    </a>
+                    <a class="right carousel-control" href="#eventCarousel" data-slide="next">
+                        <span class="glyphicon glyphicon-chevron-right"></span>
+                    </a>
+                </div>
+            </section>
+        </div>
+
+        <!-- Modal Ajouter un événement (Bootstrap 3) -->
+        <div class="modal fade" id="addEventModal" tabindex="-1">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <form>
+                        <div class="modal-header">
+                            <button type="button" class="close" data-dismiss="modal">&times;</button>
+                            <h4 class="modal-title">Ajouter un événement</h4>
+                        </div>
+                        <div class="modal-body">
+                            <div class="form-group">
+                                <label>Titre</label>
+                                <input type="text" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Lieu</label>
+                                <input type="text" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Numéro WhatsApp</label>
+                                <input type="text" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Date</label>
+                                <input type="date" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Nombre de jours</label>
+                                <input type="number" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Nombre de places</label>
+                                <input type="number" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Prix</label>
+                                <input type="text" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Image</label>
+                                <input type="file" class="form-control" accept="image/*">
+                            </div>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-default" data-dismiss="modal">Annuler</button>
+                            <button type="submit" class="btn btn-success">Ajouter</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+
+
+
+        <!-- Content Wrapper --> <!-- Footer -->
+        <footer class="main-footer text-center">
+            <strong>&copy; 2025 Huyel Voyages.</strong> Tous droits réservés.
+        </footer>
+
+    </div>
+
+    <!-- Scripts -->
+    <script src="../public/assets/bower_components/jquery/dist/jquery.min.js"></script>
+    <script src="../public/assets/bower_components/bootstrap/dist/js/bootstrap.min.js"></script>
+    <script src="../public/assets/dist/js/adminlte.min.js"></script>
+</body>
+
+</html>

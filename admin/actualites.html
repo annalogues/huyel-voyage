@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Espace Admin | Huyel Voyages</title>
+    <meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" name="viewport">
+
+    <!-- Bootstrap 3.3.7 -->
+    <link rel="stylesheet" href="../public/assets/bower_components/bootstrap/dist/css/bootstrap.min.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="../public/assets/bower_components/font-awesome/css/font-awesome.min.css">
+    <!-- Ionicons -->
+    <link rel="stylesheet" href="../public/assets/bower_components/Ionicons/css/ionicons.min.css">
+    <!-- Theme style -->
+    <link rel="stylesheet" href="../public/assets/dist/css/AdminLTE.min.css">
+    <!-- AdminLTE Skins -->
+    <link rel="stylesheet" href="../public/assets/dist/css/skins/skin-blue.min.css">
+
+    <!-- Google Font -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600,700">
+</head>
+
+<body class="hold-transition skin-blue sidebar-mini">
+    <div class="wrapper">
+
+        <!-- Main Header -->
+        <header class="main-header">
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                <span class="logo-mini"><b>H</b>Y</span>
+                <span class="logo-lg"><b>Huyel</b> Voyages</span>
+            </a>
+
+            <!-- Navbar -->
+            <nav class="navbar navbar-static-top" role="navigation">
+                <!-- Sidebar toggle button-->
+                <a href="#" class="sidebar-toggle" data-toggle="push-menu" role="button">
+                    <span class="sr-only">Toggle navigation</span>
+                </a>
+                <div class="navbar-custom-menu">
+                    <ul class="nav navbar-nav">
+                        <!-- User Account -->
+                        <li class="dropdown user user-menu">
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                                <img src="../public/assets/img/user2-160x160.jpg" class="user-image" alt="User Image">
+                                <span class="hidden-xs">Administrateur</span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li class="user-header">
+                                    <img src="../public/assets/img/user2-160x160.jpg" class="img-circle"
+                                        alt="User Image">
+                                    <p>Administrateur - Huyel Voyages</p>
+                                </li>
+                                <li class="user-footer">
+                                    <div class="pull-left">
+                                        <a href="#" class="btn btn-default btn-flat">Profil</a>
+                                    </div>
+                                    <div class="pull-right">
+                                        <a href="#" class="btn btn-default btn-flat">Déconnexion</a>
+                                    </div>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </header>
+
+        <!-- Sidebar -->
+        <aside class="main-sidebar">
+            <section class="sidebar">
+                <!-- Sidebar user panel -->
+                <div class="user-panel">
+                    <div class="pull-left image">
+                        <img src="../public/assets/img/user2-160x160.jpg" class="img-circle" alt="User Image">
+                    </div>
+                    <div class="pull-left info">
+                        <p>Administrateur</p>
+                        <a href="#"><i class="fa fa-circle text-success"></i> En ligne</a>
+                    </div>
+                </div>
+
+                <!-- Navigation -->
+                <ul class="sidebar-menu" data-widget="tree">
+                    <li class="header">NAVIGATION</li>
+                    <li><a href="home.html"><i class="fa fa-newspaper-o text-primary"></i> <span>Accueil</span></a>
+                    </li>
+                    <li><a href="actualites.html"><i class="fa fa-newspaper-o text-primary"></i> <span>Actualités</span></a>
+                    </li>
+                    <li><a href="evenements.html"><i class="fa fa-calendar text-success"></i> <span>Événements</span></a>
+                    </li>
+                    <li><a href="destinations.html"><i class="fa fa-map-marker text-danger"></i>
+                            <span>Destinations</span></a></li>
+                    <li><a href="message.html"><i class="fa fa-envelope text-warning"></i> <span>Messages</span></a></li>
+                </ul>
+            </section>
+        </aside>
+
+        <!-- Content Wrapper -->
+
+        <!-- ==================== SECTION ACTUALITÉS ==================== -->
+        <div class="content-wrapper" id="actualites">
+            <section class="content container py-5">
+
+                <!-- Header -->
+                <div class="clearfix">
+                    <h1 class="pull-left text-primary">Gestion des Actualités</h1>
+                    <!-- Bouton Ajouter -->
+                    <button class="btn btn-primary pull-right" style="margin-right: 50px;" data-toggle="modal" data-target="#modalAddNews">
+                        <i class="fa fa-plus"></i> Ajouter une actualité
+                    </button>
+                </div>
+                <hr>
+
+                <!-- Carrousel Bootstrap 3 -->
+                <div id="newsCarousel" class="carousel slide" data-ride="carousel">
+
+                    <!-- Slides -->
+                    <div class="carousel-inner">
+
+                        <!-- Actualité 1 -->
+                        <div class="item active text-center">
+                            <div class="thumbnail" style="max-width:500px; margin:0 auto;">
+                                <img src="../public/assets/img/huyel.png" alt="actu"
+                                    style="max-height:250px; object-fit:cover;">
+                                <div class="caption">
+                                    <h4><strong>Inauguration de notre nouvelle destination</strong></h4>
+                                    <p><i class="fa fa-calendar text-info"></i> 20 Août 2025</p>
+                                    <p>Inauguration de notre nouvelle destination au Sénégal.</p>
+                                    <p><span class="label label-success">Nouveau</span></p>
+                                    <button class="btn btn-danger btn-block">
+                                        <i class="fa fa-trash"></i> Supprimer
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Exemple autre actualité -->
+                        <div class="item text-center">
+                            <div class="thumbnail" style="max-width:500px; margin:0 auto;">
+                                <img src="../public/assets/img/huyel.png" alt="actu"
+                                    style="max-height:250px; object-fit:cover;">
+                                <div class="caption">
+                                    <h4><strong>Lancement d’un nouveau partenariat</strong></h4>
+                                    <p><i class="fa fa-calendar text-info"></i> 10 Septembre 2025</p>
+                                    <p>Annonce de notre partenariat stratégique avec une compagnie locale.</p>
+                                    <p><span class="label label-warning">Important</span></p>
+                                    <button class="btn btn-danger btn-block">
+                                        <i class="fa fa-trash"></i> Supprimer
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Contrôles -->
+                    <a class="left carousel-control" href="#newsCarousel" data-slide="prev">
+                        <span class="glyphicon glyphicon-chevron-left"></span>
+                    </a>
+                    <a class="right carousel-control" href="#newsCarousel" data-slide="next">
+                        <span class="glyphicon glyphicon-chevron-right"></span>
+                    </a>
+                </div>
+
+            </section>
+        </div>
+
+        <!-- ==================== MODALE AJOUT ACTUALITÉ ==================== -->
+        <div class="modal fade" id="modalAddNews" tabindex="-1" role="dialog" aria-labelledby="modalAddNewsLabel">
+            <div class="modal-dialog" role="document">
+                <form id="newsForm">
+                    <div class="modal-content">
+                        <div class="modal-header bg-primary">
+                            <button type="button" class="close" data-dismiss="modal">&times;</button>
+                            <h4 class="modal-title" id="modalAddNewsLabel">Ajouter une actualité</h4>
+                        </div>
+                        <div class="modal-body">
+                            <!-- Image -->
+                            <div class="form-group">
+                                <label>Image</label>
+                                <input type="file" class="form-control" id="newsImage" required>
+                            </div>
+                            <!-- Date -->
+                            <div class="form-group">
+                                <label>Date</label>
+                                <input type="date" class="form-control" id="newsDate" required>
+                            </div>
+                            <!-- Description -->
+                            <div class="form-group">
+                                <label>Description</label>
+                                <textarea class="form-control" id="newsDescription" rows="3" required></textarea>
+                            </div>
+                            <!-- Badge -->
+                            <div class="form-group">
+                                <label>Badge</label>
+                                <select class="form-control" id="newsBadge">
+                                    <option value="success">Nouveau</option>
+                                    <option value="warning">Important</option>
+                                    <option value="info">Info</option>
+                                    <option value="danger">Urgent</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="submit" class="btn btn-success">Ajouter</button>
+                            <button type="button" class="btn btn-default" data-dismiss="modal">Annuler</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+
+
+        <!-- Footer -->
+        <footer class="main-footer text-center">
+            <strong>&copy; 2025 Huyel Voyages.</strong> Tous droits réservés.
+        </footer>
+
+    </div>
+
+    <!-- Scripts -->
+    <script src="../public/assets/bower_components/jquery/dist/jquery.min.js"></script>
+    <script src="../public/assets/bower_components/bootstrap/dist/js/bootstrap.min.js"></script>
+    <script src="../public/assets/dist/js/adminlte.min.js"></script>
+</body>
+
+</html>
